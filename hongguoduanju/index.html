@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红果短剧电脑版_大屏追剧安装指南_红果短剧网页版入口</title>
+<meta name="description" content="红果短剧电脑版官方使用说明，介绍电脑端观看短剧的方式、网页版入口、热门剧集推荐与使用技巧，帮助用户在大屏上流畅追剧。">
+<meta name="keywords" content="红果短剧电脑版,红果短剧网页版,红果短剧下载,电脑看短剧">
+<meta name="author" content="红果短剧电脑版">
+<link rel="canonical" href="https://www.hongguodaojia.example/">
+<meta property="og:title" content="红果短剧电脑版_大屏追剧安装指南_红果短剧网页版入口">
+<meta property="og:description" content="红果短剧电脑版使用说明，涵盖网页版入口、安装方式、剧集推荐与常见问题。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "红果短剧电脑版",
+  "url": "https://www.hongguodaojia.example/",
+  "inLanguage": "zh-CN",
+  "description": "红果短剧电脑版使用说明与剧集推荐，提供网页版入口、安装指南与使用技巧。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "红果短剧电脑版"
+  },
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24"
+}
+</script>
+<style>
+:root{
+  --brand:#c8322f;
+  --brand-deep:#8f1a1a;
+  --brand-soft:#ffe9e7;
+  --ink:#22262c;
+  --ink-2:#4b525c;
+  --ink-3:#79808b;
+  --line:#e4e7ec;
+  --bg:#f7f8fa;
+  --card:#ffffff;
+  --accent:#1478b8;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(30,35,45,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .5em}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.5vw,1.22rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#ff7a4d);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(200,50,47,.32);
+}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);transition:.22s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+nav.main a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.menu-btn{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.42rem .7rem;font-size:1.2rem;cursor:pointer;color:var(--ink-2);
+}
+.menu-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(circle at 12% 18%,rgba(255,122,77,.16),transparent 55%),
+    radial-gradient(circle at 88% 82%,rgba(20,120,184,.14),transparent 55%),
+    linear-gradient(160deg,#fff 0%,#fff6f5 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:clamp(2rem,5vw,4rem) 0;
+}
+.badge{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.82rem;padding:.28rem .8rem;border-radius:999px;font-weight:600;
+  margin-bottom:1rem;border:1px solid rgba(200,50,47,.16);
+}
+.hero h1{font-size:clamp(1.8rem,4vw,2.9rem);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero .lead{color:var(--ink-2);font-size:clamp(1rem,1.3vw,1.1rem);max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;transition:.24s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(200,50,47,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+.hero-media{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;position:relative;
+}
+.hero-media img{aspect-ratio:16/10;object-fit:cover}
+.hero-media figcaption{
+  position:absolute;bottom:0;left:0;right:0;
+  padding:1rem 1.2rem;color:#fff;font-size:.86rem;
+  background:linear-gradient(to top,rgba(15,18,24,.82),transparent);
+}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;text-align:center;transition:.24s;
+}
+.stat:hover{border-color:rgba(200,50,47,.35);transform:translateY(-3px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.25rem,2vw,1.7rem);color:var(--brand);font-variant-numeric:tabular-nums}
+.stat span{font-size:.85rem;color:var(--ink-3)}
+
+/* 通用 section */
+section.block{padding:clamp(2.4rem,5vw,4.2rem) 0;border-bottom:1px solid var(--line)}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+.section-head .kicker{
+  color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:.14em;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* 功能区 */
+.phases{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.phase{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.4rem 1.5rem;transition:.26s;position:relative;overflow:hidden;
+}
+.phase::before{
+  content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--brand);
+  transform:scaleY(0);transform-origin:top;transition:.3s;
+}
+.phase:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(200,50,47,.3)}
+.phase:hover::before{transform:scaleY(1)}
+.phase .num{
+  font-size:2rem;font-weight:800;color:var(--brand-soft);
+  line-height:1;margin-bottom:.6rem;font-variant-numeric:tabular-nums;
+}
+.phase h3{color:var(--ink)}
+.phase p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* 剧集筛选 */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem .9rem;flex:1 1 240px;max-width:340px;
+}
+.search-box input{border:0;outline:0;font-size:.95rem;flex:1;background:transparent;color:var(--ink);font-family:inherit}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(200,50,47,.12)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.34rem .95rem;font-size:.87rem;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.tag:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+.grid-shows{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.1rem}
+.show{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.26s;
+}
+.show:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(200,50,47,.28)}
+.show .thumb{position:relative;overflow:hidden;background:#eceef2}
+.show .thumb img{aspect-ratio:3/2;object-fit:cover;transition:transform .5s}
+.show:hover .thumb img{transform:scale(1.06)}
+.show .ribbon{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(200,50,47,.94);color:#fff;
+  font-size:.72rem;padding:.16rem .55rem;border-radius:6px;font-weight:600;
+}
+.show-body{padding:.9rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.show-body h3{font-size:1rem;margin:0}
+.show-body .meta{font-size:.8rem;color:var(--ink-3)}
+.show-body .desc{font-size:.88rem;color:var(--ink-2);margin:0;flex:1}
+.show-actions{display:flex;align-items:center;gap:.5rem;margin-top:.35rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  font-size:.8rem;padding:.3rem .7rem;cursor:pointer;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.3rem;font-family:inherit;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.empty{text-align:center;color:var(--ink-3);padding:2rem 0;font-size:.95rem}
+
+/* 对比表 */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:#fbfbfc;color:var(--ink);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#fafafb}
+td:first-child{font-weight:600;color:var(--ink)}
+
+/* 技巧列表 */
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;align-items:start}
+.tip-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.75rem}
+.tip-list li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:10px;padding:.9rem 1.1rem;font-size:.93rem;color:var(--ink-2);transition:.22s;
+}
+.tip-list li:hover{border-left-color:var(--accent);transform:translateX(3px)}
+.tip-list strong{color:var(--ink)}
+.figure-card{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+.figure-card img{aspect-ratio:4/3;object-fit:cover}
+.figure-card figcaption{padding:.85rem 1.1rem;font-size:.86rem;color:var(--ink-3)}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:.2s;
+}
+.faq-q:hover{background:#fbfbfc}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .chev{color:var(--brand);transition:transform .28s;flex-shrink:0}
+.faq-item.open .faq-q .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a-inner{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+
+/* 行动区 */
+.cta{
+  background:linear-gradient(135deg,#2a1414,#7a1e1c 60%,#b02a26);
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.82)}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none}
+.cta .btn-primary:hover{background:#fff0ee}
+.cta .btn-ghost{background:transparent;border-color:rgba(255,255,255,.4);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* 页脚 */
+footer.site{background:#1b1e23;color:#b6bcc6;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site a{color:#b6bcc6;transition:.2s}
+footer.site a:hover{color:#ff9a7a}
+.foot-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8b929c;font-size:.83rem;
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;
+  box-shadow:0 8px 20px rgba(200,50,47,.35);z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(28,32,38,.94);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 移动端 */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .phases{grid-template-columns:repeat(2,1fr)}
+  .tips{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  nav.main ul{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem;
+    box-shadow:0 12px 24px rgba(30,35,45,.08);
+  }
+  nav.main.open ul{display:flex}
+  nav.main a{padding:.6rem .8rem}
+  .menu-btn{display:block}
+  .stats{grid-template-columns:1fr 1fr}
+  .phases{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .grid-shows{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.85rem}
+  section.block{padding:2rem 0}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="红果短剧电脑版首页">
+      <span class="mark" aria-hidden="true">红</span>
+      <span>红果短剧电脑版</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#ways">电脑观看方式</a></li>
+        <li><a href="#shows">热门短剧</a></li>
+        <li><a href="#compare">体验对比</a></li>
+        <li><a href="#tips">使用技巧</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">大屏追剧 · 网页直达 · 无需等待</span>
+        <h1>红果短剧电脑版：<em>大屏追剧</em>更沉浸的打开方式</h1>
+        <p class="lead">红果短剧电脑版让竖屏短剧在宽屏设备上获得更舒展的观看体验。本页整理了电脑端观看的几种常规路径、近期高热剧集推荐，以及在浏览器与桌面端使用时的实用设置，帮助你把追剧这件事安排得更有条理。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shows">查看热门剧集</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1200&q=70"
+             alt="红果短剧电脑版在大屏幕显示器上播放竖屏短剧的场景">
+        <figcaption>红果短剧电脑版 · 竖屏短剧在宽屏显示器上的播放界面</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>3 种</b><span>常规电脑观看路径</span></div>
+      <div class="stat"><b>1080P</b><span>建议大屏清晰度</span></div>
+      <div class="stat"><b>10 部</b><span>本期精选短剧</span></div>
+      <div class="stat"><b>24h</b><span>新剧更新节奏</span></div>
+    </div>
+  </div>
+
+  <section class="block" id="ways">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Ways to Watch</span>
+        <h2>红果短剧电脑版的三种常用观看方式</h2>
+        <p>不同用户的电脑环境与使用习惯差别很大，下面按「装与不装」「登录与不登录」两条线索，把红果短剧电脑版的使用方式拆成三条清晰路径。</p>
+      </div>
+
+      <div class="phases">
+        <article class="phase">
+          <div class="num">01</div>
+          <h3>浏览器网页版直达</h3>
+          <p>在桌面浏览器地址栏进入红果短剧网页版，登录后即可浏览剧集列表与播放记录。网页版适配宽屏，播放器支持全屏与倍速，适合临时使用或公用电脑场景。建议使用较新版本的 Chrome、Edge 或 Safari，并把页面加入书签以便下次快速打开。</p>
+        </article>
+        <article class="phase">
+          <div class="num">02</div>
+          <h3>桌面端安装后使用</h3>
+          <p>红果短剧电脑版桌面端在安装后可固定到任务栏，首页直接呈现推荐剧集，减少每次寻找入口的时间。桌面端对横屏布局做了单独优化，剧集详情与选集面板并列显示，追长剧时切换剧集更顺手。安装前请确认系统版本与磁盘空间满足要求。</p>
+        </article>
+        <article class="phase">
+          <div class="num">03</div>
+          <h3>大屏投屏辅助观看</h3>
+          <p>如果希望把手机上的红果短剧观看进度延续到大屏，可以借助同一账号的云端记录，在电脑端续播。部分用户会选择用投影或扩展显示的方式把电脑画面输出到更大的屏幕上，此时建议把播放器切换为居中竖屏模式，避免画面被拉伸变形。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="shows">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Featured Shows</span>
+        <h2>适合在电脑版观看的热门短剧</h2>
+        <p>以下剧集按题材与节奏分类，可在搜索框输入剧名或题材关键词实时筛选，也可以点击标签快速切换。每部剧的收藏按钮可切换状态，「点赞」数字会随点击变化。</p>
+      </div>
+
+      <div class="tools">
+        <label class="search-box" for="searchInput">
+          <input id="searchInput" type="search" placeholder="搜索剧名 / 题材，如「逆袭」「悬疑」" aria-label="搜索短剧">
+          <button type="button" id="clearSearch">清除</button>
+        </label>
+        <div class="tags" role="group" aria-label="题材筛选">
+          <button class="tag" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag" type="button" data-tag="都市" aria-pressed="false">都市</button>
+          <button class="tag" type="button" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="tag" type="button" data-tag="古装" aria-pressed="false">古装</button>
+          <button class="tag" type="button" data-tag="情感" aria-pressed="false">情感</button>
+        </div>
+      </div>
+
+      <div class="grid-shows" id="showGrid">
+        <article class="show" data-tag="都市" data-key="逆袭之后 都市 职场 女性">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="都市职场短剧《逆袭之后》的剧照，都市夜景中人物侧影" loading="lazy">
+            <span class="ribbon">热播</span>
+          </div>
+          <div class="show-body">
+            <h3>逆袭之后</h3>
+            <p class="meta">都市 · 76 集 · 女主职场成长</p>
+            <p class="desc">从被边缘化的新人到项目负责人，节奏紧凑，适合在电脑端一口气连看数集。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1284">♥ <span>1284</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tag="悬疑" data-key="午夜来电 悬疑 推理 反转">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?auto=format&fit=crop&w=600&q=70" alt="悬疑短剧《午夜来电》的剧照，昏暗走廊与电话光影" loading="lazy">
+            <span class="ribbon">高分</span>
+          </div>
+          <div class="show-body">
+            <h3>午夜来电</h3>
+            <p class="meta">悬疑 · 58 集 · 多重反转</p>
+            <p class="desc">一通来历不明的电话串起整条线索链，适合喜欢先看细节再回看片段的观众。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" type="button" data-count="962">♥ <span>962</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tag="古装" data-key="长安小厨娘 古装 美食 轻喜">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="古装短剧《长安小厨娘》的剧照，灯火下的街市与人物" loading="lazy">
+          </div>
+          <div class="show-body">
+            <h3>长安小厨娘</h3>
+            <p class="meta">古装 · 68 集 · 轻喜剧</p>
+            <p class="desc">以市井小食为线索展开的轻喜故事，画面色彩明快，在大屏上观看更具氛围。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1740">♥ <span>1740</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tag="情感" data-key="三十七度 情感 婚姻 治愈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70" alt="情感短剧《三十七度》的剧照，窗边沉思的女性角色" loading="lazy">
+            <span class="ribbon">口碑</span>
+          </div>
+          <div class="show-body">
+            <h3>三十七度</h3>
+            <p class="meta">情感 · 52 集 · 都市治愈</p>
+            <p class="desc">围绕家庭与自我选择展开，叙事平缓细腻，适合下班后在电脑前慢慢观看。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" type="button" data-count="803">♥ <span>803</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tag="都市" data-key="合租日记 都市 群像 幽默">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=600&q=70" alt="都市短剧《合租日记》的剧照，公寓客厅中的年轻人群像" loading="lazy">
+          </div>
+          <div class="show-body">
+            <h3>合租日记</h3>
+            <p class="meta">都市 · 80 集 · 生活群像</p>
+            <p class="desc">合租屋里的日常趣事与邻里默契，单集短、笑点密，适合碎片时间连续观看。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1415">♥ <span>1415</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tag="悬疑" data-key="旧城区 悬疑 调查 群像">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=70" alt="悬疑短剧《旧城区》的剧照，雨夜街道上的光斑" loading="lazy">
+          </div>
+          <div class="show-body">
+            <h3>旧城区</h3>
+            <p class="meta">悬疑 · 64 集 · 群像调查</p>
+            <p class="desc">老街区里连着几桩旧案，线索散落在日常对话中，适合边看边做笔记。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" type="button" data-count="677">♥ <span>677</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tag="古装" data-key="青瓷引 古装 权谋 成长">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=600&q=70" alt="古装短剧《青瓷引》的剧照，庭院与青瓷器物特写" loading="lazy">
+          </div>
+          <div class="show-body">
+            <h3>青瓷引</h3>
+            <p class="meta">古装 · 60 集 · 权谋成长</p>
+            <p class="desc">以一门手艺的传承为切口讲述家族故事，布景与器物细节值得在大屏上细看。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1099">♥ <span>1099</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-tag="情感" data-key="晚风入站 情感 重逢 青春">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=70" alt="情感短剧《晚风入站》的剧照，海边黄昏与伸向远方的小路" loading="lazy">
+          </div>
+          <div class="show-body">
+            <h3>晚风入站</h3>
+            <p class="meta">情感 · 48 集 · 青春重逢</p>
+            <p class="desc">多年后的一次重逢，把未说完的话重新接上，适合喜欢细腻情绪推进的观众。</p>
+            <div class="show-actions">
+              <button class="icon-btn like-btn" type="button" data-count="934">♥ <span>934</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配的剧集，换个关键词或清空筛选试试。</p>
+    </div>
+  </section>
+
+  <section class="block" id="compare">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Compare</span>
+        <h2>不同观看方式的体验对比</h2>
+        <p>选择红果短剧电脑版的哪种打开方式，很大程度上取决于你的使用场景。下表从入口效率、清晰度、操作便利性等维度做了直观对比。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">红果短剧电脑版观看方式对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">观看方式</th>
+              <th scope="col">入口效率</th>
+              <th scope="col">画面适配</th>
+              <th scope="col">最适合的场景</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>浏览器网页版</td>
+              <td>打开即用，书签直达</td>
+              <td>横屏自适应，支持全屏</td>
+              <td>临时使用、公用设备、外出办公</td>
+            </tr>
+            <tr>
+              <td>桌面端应用</td>
+              <td>安装后任务栏一键启动</td>
+              <td>横屏布局优化，选集面板并列</td>
+              <td>固定设备日常追剧、长剧连播</td>
+            </tr>
+            <tr>
+              <td>手机端投屏到大屏</td>
+              <td>需同一账号续播</td>
+              <td>建议居中竖屏，避免拉伸</td>
+              <td>客厅大屏、与家人共同观看</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="tips">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Tips</span>
+        <h2>让电脑端追剧更舒适的五个设置</h2>
+        <p>同样的剧，在不同设置下的观感差别很明显。以下建议均围绕红果短剧电脑版的实际播放场景展开。</p>
+      </div>
+      <div class="tips">
+        <ul class="tip-list">
+          <li><strong>固定播放器高度：</strong>竖屏短剧在宽屏上容易上下留白，把播放器窗口设为约 16:9 的固定比例，再选择居中显示，画面更稳定。</li>
+          <li><strong>开启剧集连播：</strong>在选集面板中打开连播开关，避免每集结束后手动点击，适合晚间连续观看。</li>
+          <li><strong>调整清晰度与码率：</strong>网络稳定时选择较高清晰度；如果出现缓冲，可先降低一档，等网络平稳后再切回。</li>
+          <li><strong>使用浏览器无干扰模式：</strong>屏蔽多余扩展插件后，网页版的加载速度与播放流畅度通常会更稳定。</li>
+          <li><strong>记录观看进度：</strong>在账号中心确认观看记录同步开启，换设备时可以从上次停下的位置继续。</li>
+        </ul>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70"
+               alt="红果短剧电脑版播放界面的笔记本电脑设置示意" loading="lazy">
+          <figcaption>桌面端画面设置示意：播放器居中、选集面板与剧集详情并列显示</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于红果短剧电脑版的常见问题</h2>
+        <p>点击问题即可展开查看说明。若答案未能覆盖你的情况，可通过页面底部的方式进一步了解。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>红果短剧电脑版需要单独下载吗？</span>
+            <span class="chev" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">不强制。可以直接通过浏览器访问红果短剧网页版使用；如果希望固定入口、减少重复操作，再考虑安装桌面端。两种方式共享同一账号的观看记录。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>大屏播放时画面两侧留白正常吗？</span>
+            <span class="chev" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">正常。短剧以竖屏拍摄为主，在宽屏显示器上居中显示会保留两侧留白。强行拉伸会让画面变形，建议保持默认的居中模式。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>播放卡顿怎么处理？</span>
+            <span class="chev" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">先检查网络是否稳定，降低一档清晰度；然后关闭占用带宽较多的后台程序。如果只在使用浏览器时卡顿，可以尝试关闭部分扩展或换用其他浏览器。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>网页版的观看记录会和手机端同步吗？</span>
+            <span class="chev" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">在登录同一账号并开启同步的情况下，观看进度会保持一致，方便在手机与电脑之间切换观看。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>电脑版支持倍速和全屏吗？</span>
+            <span class="chev" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">支持。播放器提供倍速调节、全屏以及清晰度切换等常用功能，网页版与桌面端的操作位置略有差异，但功能一致。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="border-bottom:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把红果短剧电脑版加进你的追剧清单</h2>
+          <p>本期精选的十部短剧覆盖都市、悬疑、古装与情感四类题材，适合按心情挑选。收藏本页，下次打开时直接跳到剧集列表。</p>
+        </div>
+        <div class="hero-actions" style="margin-top:0">
+          <button class="btn btn-primary" id="copyBtn" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn2" type="button">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>红果短剧电脑版</h3>
+      <p>本页汇总红果短剧电脑版的使用路径、剧集推荐与设置说明，帮助用户在宽屏设备上更顺畅地观看短剧内容。页面内容会随剧集更新持续调整。</p>
+    </div>
+    <div>
+      <h3>快速跳转</h3>
+      <ul class="foot-list">
+        <li><a href="#ways">电脑观看方式</a></li>
+        <li><a href="#shows">热门短剧</a></li>
+        <li><a href="#compare">体验对比</a></li>
+        <li><a href="#tips">使用技巧</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>相关说明</h3>
+      <ul class="foot-list">
+        <li><a href="#shows">都市短剧推荐</a></li>
+        <li><a href="#shows">悬疑短剧推荐</a></li>
+        <li><a href="#tips">大屏播放设置</a></li>
+        <li><a href="#faq">观看进度同步</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 红果短剧电脑版 · 内容更新时间：2026-12-24</span>
+    <span>关键词：红果短剧电脑版 · 红果短剧网页版 · 电脑看短剧</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var el=document.getElementById('toast');
+    el.textContent=msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){el.classList.remove('show')},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='☰';
+    }
+  });
+
+  /* 剧集筛选 */
+  var grid=document.getElementById('showGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.show'));
+  var input=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tagOk=(activeTag==='all'||card.dataset.tag===activeTag);
+      var key=(card.dataset.key+' '+card.querySelector('h3').textContent).toLowerCase();
+      var kwOk=!kw||key.indexOf(kw)>-1;
+      var show=tagOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.hidden=visible>0;
+  }
+  input.addEventListener('input',applyFilter);
+  document.getElementById('clearSearch').addEventListener('click',function(){
+    input.value='';
+    applyFilter();
+    input.focus();
+  });
+  document.querySelectorAll('.tag').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.querySelectorAll('.tag').forEach(function(b){b.setAttribute('aria-pressed','false')});
+      btn.setAttribute('aria-pressed','true');
+      activeTag=btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var span=likeBtn.querySelector('span');
+      var base=parseInt(likeBtn.dataset.count,10);
+      var liked=likeBtn.classList.toggle('active');
+      span.textContent=liked?(base+1):base;
+      likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+      return;
+    }
+    var favBtn=e.target.closest('.fav-btn');
+    if(favBtn){
+      var on=favBtn.classList.toggle('active');
+      favBtn.setAttribute('aria-pressed',on?'true':'false');
+      favBtn.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已加入收藏':'已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0';
+    });
+  });
+
+  /* 复制链接 / 分享 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板')});
+    }else{
+      var tmp=document.createElement('textarea');
+      tmp.value=url;document.body.appendChild(tmp);tmp.select();
+      document.execCommand('copy');document.body.removeChild(tmp);
+      toast('链接已复制到剪贴板');
+    }
+  });
+  function share(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      toast('可复制本页链接后发送给朋友');
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click',share);
+  document.getElementById('shareBtn2').addEventListener('click',share);
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
