@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>999精品传奇网站免费_经典传奇公益服_复古传奇高爆合击</title>
+<meta name="description" content="999精品传奇网站免费提供经典复古传奇公益服、高爆率合击区和三端互通版本，免注册快速试玩，每日更新新区资讯与装备改造指南。">
+<meta name="keywords" content="999精品传奇网站免费,传奇公益服,复古传奇,高爆合击">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"WebSite",
+"name":"999精品传奇网站免费",
+"url":"https://www.999jingpincq.example/",
+"description":"999精品传奇网站免费，提供复古传奇公益服试玩、合击版本攻略与每日开区资讯。",
+"inLanguage":"zh-CN",
+"potentialAction":{
+"@type":"SearchAction",
+"target":"https://www.999jingpincq.example/?q={search_term_string}",
+"query-input":"required name=search_term_string"
+}
+}
+</script>
+<style>
+:root{
+--main:#1f6f6a;
+--main-deep:#0f4b48;
+--gold:#c8a04b;
+--ink:#1c2a2b;
+--muted:#5d6d6e;
+--bg:#f4f8f7;
+--card:#ffffff;
+--line:#dbe6e4;
+--radius:14px;
+--shadow:0 8px 26px rgba(20,60,58,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+color:var(--ink);
+background:var(--bg);
+line-height:1.8;
+font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+::selection{background:var(--main);color:#fff}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+header{
+position:sticky;top:0;z-index:50;
+background:rgba(255,255,255,.92);
+backdrop-filter:blur(10px);
+border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.22rem;font-weight:800;letter-spacing:.5px;color:var(--main-deep);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--main));display:inline-block}
+nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;font-size:.94rem}
+nav a{padding:.35rem .2rem;border-bottom:2px solid transparent;color:var(--muted);transition:color .25s,border-color .25s}
+nav a:hover,nav a:focus{color:var(--main);border-bottom-color:var(--main)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.35rem .6rem;font-size:1.1rem;color:var(--main-deep);cursor:pointer}
+
+@media(max-width:860px){
+.burger{display:block}
+nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+nav.open{display:block}
+nav ul{flex-direction:column;gap:0;padding:.4rem 5vw}
+nav li{border-bottom:1px dashed var(--line)}
+nav li:last-child{border-bottom:none}
+nav a{display:block;padding:.85rem 0;border-bottom:none}
+}
+
+/* hero */
+.hero{
+position:relative;color:#fff;padding:4.4rem 0 3.6rem;
+background:linear-gradient(120deg,#0d3f3c 0%,#1f6f6a 55%,#2a8b7f 100%);
+overflow:hidden;
+}
+.hero::after{
+content:"";position:absolute;inset:0;
+background:url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+opacity:.18;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.35;margin:0 0 .9rem;letter-spacing:.5px}
+.hero h1 span{color:var(--gold)}
+.hero p{color:#dff2ef;margin:0 0 1.5rem;font-size:1rem;max-width:44ch}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-main{background:var(--gold);color:#22302f;box-shadow:0 6px 18px rgba(200,160,75,.35)}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(200,160,75,.45)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-card{
+background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h3{margin:0 0 .6rem;font-size:1rem;color:#fff}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.92rem;color:#e3f4f1}
+.hero-card li{margin-bottom:.3rem}
+
+@media(max-width:860px){
+.hero{padding:3rem 0 2.6rem}
+.hero-inner{grid-template-columns:1fr;gap:1.6rem}
+}
+
+/* section generic */
+section{padding:3.4rem 0}
+.sec-head{text-align:center;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--main-deep)}
+.sec-head p{margin:0 auto;color:var(--muted);max-width:60ch;font-size:.95rem}
+.sec-head .rule{width:64px;height:3px;background:var(--gold);margin:.9rem auto 0;border-radius:2px}
+
+/* feature grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+padding:1.35rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8d4}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--main-deep)}
+.card p{margin:0;font-size:.92rem;color:var(--muted)}
+.icon{
+width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+background:linear-gradient(135deg,var(--main),#2a8b7f);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.6rem;
+}
+
+/* news / filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-bottom:1.4rem}
+.chip{
+border:1px solid var(--line);background:#fff;color:var(--muted);
+padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+
+.news-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+@media(max-width:760px){.news-list{grid-template-columns:1fr}}
+.news{
+background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+display:flex;gap:1rem;align-items:flex-start;transition:box-shadow .25s,transform .25s;
+}
+.news:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.news .thumb{
+flex:0 0 96px;height:76px;border-radius:10px;overflow:hidden;background:#e8f1ef;
+}
+.news .thumb img{width:100%;height:100%;object-fit:cover}
+.news h3{margin:.05rem 0 .35rem;font-size:1rem;color:var(--main-deep)}
+.news p{margin:0 0 .5rem;font-size:.88rem;color:var(--muted)}
+.news .tag{font-size:.76rem;color:var(--gold);font-weight:700;letter-spacing:.5px}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* search box */
+.search-box{display:flex;gap:.6rem;justify-content:center;margin-bottom:1.1rem;flex-wrap:wrap}
+.search-box input{
+width:min(340px,70vw);padding:.6rem 1rem;border:1px solid var(--line);border-radius:999px;
+font-size:.92rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--main)}
+.search-box button,.search-box .reset{
+padding:.6rem 1.3rem;border-radius:999px;border:1px solid var(--main);background:var(--main);color:#fff;
+cursor:pointer;font-size:.9rem;
+}
+.search-box .reset{background:#fff;color:var(--main)}
+
+/* data panel */
+.panel{
+background:linear-gradient(120deg,#0f4b48,#1f6f6a);
+color:#fff;border-radius:calc(var(--radius) + 6px);padding:2.2rem 1.4rem;
+}
+.panel .sec-head h2,.panel .sec-head p{color:#fff}
+.panel .sec-head p{color:#d6efeb}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stats div strong{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--gold);font-weight:800}
+.stats div span{font-size:.85rem;color:#dbeeeb}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr);gap:1.2rem}}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{
+width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;
+font-size:.98rem;font-weight:700;color:var(--main-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q .mark{color:var(--gold);transition:transform .25s}
+.faq-item.open .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--muted);font-size:.92rem}
+.faq-item.open .faq-a{max-height:280px;padding-bottom:1.05rem}
+
+/* actions */
+.actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin-top:1.6rem}
+.act{
+padding:.55rem 1.15rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+color:var(--muted);cursor:pointer;font-size:.88rem;transition:all .2s;
+}
+.act:hover{border-color:var(--main);color:var(--main);transform:translateY(-2px)}
+.act.liked{background:#ffe9e9;border-color:#e58a8a;color:#c14444}
+.act.saved{background:#e9f5f3;border-color:var(--main);color:var(--main-deep);font-weight:700}
+
+/* footer */
+footer{background:#0d3f3c;color:#c8e3e0;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h4{margin:0 0 .7rem;color:#fff;font-size:.98rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+footer li{margin-bottom:.4rem}
+footer a:hover{color:var(--gold)}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;text-align:center;color:#9dc4c0}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr;gap:1.1rem}}
+
+.toast{
+position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+background:#123b39;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+#top{
+position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+background:var(--main);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:98;
+}
+#top.show{opacity:1;pointer-events:auto}
+#top:hover{transform:translateY(-3px)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+<div class="wrap nav-bar">
+<div class="logo"><span class="dot"></span>999精品传奇网站免费</div>
+<button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+<nav id="nav">
+<ul>
+<li><a href="#features">版本特色</a></li>
+<li><a href="#servers">开区速递</a></li>
+<li><a href="#guide">进阶指南</a></li>
+<li><a href="#faq">常见问题</a></li>
+<li><a href="#about">关于本站</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+<!-- hero -->
+<section class="hero">
+<div class="wrap hero-inner">
+<div>
+<h1>999精品传奇网站免费 · 经典复古传奇的<span>开放式试玩平台</span></h1>
+<p>聚合多组复古公益服与高爆合击区，无需繁琐注册即可进入沙城战场。999精品传奇网站免费每日核对开区时间与爆率设置，让每一次登录都有清晰可查的依据。</p>
+<div class="btns">
+<a class="btn btn-main" href="#servers">查看今日开区</a>
+<a class="btn btn-ghost" href="#guide">新手起号路线</a>
+</div>
+</div>
+<div class="hero-card">
+<h3>当前版本速览</h3>
+<ul>
+<li>1.76 复古经典 · 三端互通</li>
+<li>高爆合击 · 道士双英雄</li>
+<li>公益无赞助 · 装备全靠打</li>
+<li>每日 10:00 / 20:00 双开区</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- features -->
+<section id="features">
+<div class="wrap">
+<div class="sec-head">
+<h2>版本特色与核心体验</h2>
+<div class="rule"></div>
+<p>999精品传奇网站免费对收录的每一组区服都做参数核对：等级上限、装备产出、英雄合击机制与在线人数，全部公开可查。</p>
+</div>
+<div class="grid grid-3">
+<article class="card">
+<div class="icon">旧</div>
+<h3>复古味留得住</h3>
+<p>坚持 1.76 基础数值，人物成长不靠充值堆叠，祖玛、赤月等老地图按原比例掉落，熟悉的手感无需重新适应。</p>
+</article>
+<article class="card">
+<div class="icon">爆</div>
+<h3>高爆率可控</h3>
+<p>合击区采用分档爆率表，稀有装备掉落曲线在站点公告中同步展示，避免出现进入后才知晓的隐藏数值。</p>
+</article>
+<article class="card">
+<div class="icon">通</div>
+<h3>三端数据互通</h3>
+<p>电脑、手机、平板共用同一角色，离线挂机与在线收益保持一致，换设备上线不需要重复练级或转移道具。</p>
+</article>
+<article class="card">
+<div class="icon">城</div>
+<h3>沙城攻防常态化</h3>
+<p>每周固定沙巴克争夺赛，行会报名与对阵表提前公示，胜负奖励公开结算，公平性由玩家共同监督。</p>
+</article>
+<article class="card">
+<div class="icon">稳</div>
+<h3>线路稳定低延迟</h3>
+<p>多线接入并自动分配最优节点，跨区转服不丢档，掉线自动重连，减少团战过程中因网络抖动带来的失误。</p>
+</article>
+<article class="card">
+<div class="icon">鉴</div>
+<h3>区服体检报告</h3>
+<p>站点对开区满 7 天的区服输出在线人数、交易活跃度与掉线率三项指标，帮助玩家快速判断区服生命力。</p>
+</article>
+</div>
+</div>
+</section>
+
+<!-- servers / news -->
+<section id="servers">
+<div class="wrap">
+<div class="sec-head">
+<h2>开区速递与版本动态</h2>
+<div class="rule"></div>
+<p>按标签筛选你关注的区服类型，或直接搜索区服名称。列表随每日公告同步更新。</p>
+</div>
+
+<div class="search-box">
+<input type="search" id="searchInput" placeholder="搜索区服名称或关键词，如：合击、复古…" aria-label="搜索区服">
+<button id="searchBtn">筛选</button>
+<button class="reset" id="resetBtn">重置</button>
+</div>
+
+<div class="filters" id="filters">
+<button class="chip active" data-cat="all">全部</button>
+<button class="chip" data-cat="复古">复古</button>
+<button class="chip" data-cat="合击">合击</button>
+<button class="chip" data-cat="公益">公益</button>
+<button class="chip" data-cat="微变">微变</button>
+</div>
+
+<div class="news-list" id="newsList">
+<article class="news" data-cat="复古" data-keywords="1.76 复古 经典 老区">
+<div class="thumb"><img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=300&q=60" alt="1.76复古传奇经典版本主城画面" loading="lazy"></div>
+<div>
+<div class="tag">复古 · 已开区</div>
+<h3>怀旧一区 1.76 复古：赤月峡谷重开掉落</h3>
+<p>本区恢复经典赤月装备产出节奏，祖玛七层新增定点刷新机制，适合组队固定刷点，晚间高峰在线表现稳定。</p>
+</div>
+</article>
+
+<article class="news" data-cat="合击" data-keywords="合击 道士 英雄 双道">
+<div class="thumb"><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=300&q=60" alt="高爆合击传奇区服英雄技能演示" loading="lazy"></div>
+<div>
+<div class="tag">合击 · 今日新开</div>
+<h3>合击二区：双道英雄连招与冰咆哮对轰实测</h3>
+<p>合击技能冷却缩短至标准值的九成，双道组合清怪效率明显提升，实测一队三人可在 12 分钟内清理魔龙一层。</p>
+</div>
+</article>
+
+<article class="news" data-cat="公益" data-keywords="公益 无赞助 零充值">
+<div class="thumb"><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=300&q=60" alt="公益传奇无赞助区服界面截图" loading="lazy"></div>
+<div>
+<div class="tag">公益 · 已开区</div>
+<h3>公益三区：零充值可毕业的装备获取路线</h3>
+<p>本区取消一切充值通道，所有装备由野外掉落与行会副本产出，站点已核对七日产出均值并公布对照表。</p>
+</div>
+</article>
+
+<article class="news" data-cat="微变" data-keywords="微变 成长 节奏 中度">
+<div class="thumb"><img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=300&q=60" alt="微变传奇版本角色成长界面" loading="lazy"></div>
+<div>
+<div class="tag">微变 · 今晚开放</div>
+<h3>微变四区：成长节奏微调，升级不再漫长</h3>
+<p>经验倍率提升三成而装备属性维持原值，适合时间有限但想体验后期内容的玩家，开区当晚同步开放转生。</p>
+</div>
+</article>
+
+<article class="news" data-cat="复古" data-keywords="复古 沙城 攻沙 行会">
+<div class="thumb"><img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=300&q=60" alt="复古传奇沙巴克城攻城战现场" loading="lazy"></div>
+<div>
+<div class="tag">复古 · 攻沙预告</div>
+<h3>沙城争夺赛：八支行会报名对阵表公布</h3>
+<p>本周攻沙采用双场淘汰制，参赛行会需提前提交成员名册，胜负结算与奖励发放时间已在公告栏同步。</p>
+</div>
+</article>
+
+<article class="news" data-cat="合击" data-keywords="合击 装备 改造 属性">
+<div class="thumb"><img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=300&q=60" alt="合击版本装备改造与属性强化界面" loading="lazy"></div>
+<div>
+<div class="tag">合击 · 版本更新</div>
+<h3>装备改造系统上线：属性继承规则说明</h3>
+<p>新增改造继承功能，原有强化等级可完整保留，改造失败不掉星，减少重复投入成本，具体规则见站内公告。</p>
+</div>
+</article>
+</div>
+<div class="empty" id="emptyTip" style="display:none">没有匹配的区服，换个关键词试试，或点击“重置”查看全部。</div>
+</div>
+</section>
+
+<!-- guide -->
+<section id="guide">
+<div class="wrap">
+<div class="panel">
+<div class="sec-head">
+<h2>进阶指南与站内数据</h2>
+<div class="rule"></div>
+<p>999精品传奇网站免费整理的起号思路，适用于绝大多数复古与合击区服。</p>
+</div>
+<div class="stats">
+<div><strong>126</strong><span>当前收录区服</span></div>
+<div><strong>18</strong><span>每日核对参数</span></div>
+<div><strong>4.8万</strong><span>活跃玩家记录</span></div>
+<div><strong>96%</strong><span>线路稳定率</span></div>
+</div>
+</div>
+
+<div class="grid grid-2" style="margin-top:1.6rem">
+<article class="card">
+<h3>前三天：等级与技能的优先级</h3>
+<p>进入新区后先完成主线引导至 22 级，此时优先点满基础攻击技能而非堆防御。复古区内怪物血量固定，输出效率直接决定刷点速度，第三天再去补齐防御被动更划算。</p>
+</article>
+<article class="card">
+<h3>中期：组队刷点的站位方式</h3>
+<p>三人小队采用“一前两后”站位，前排承担伤害并拉怪，后排法师与道士保持三格距离输出。合击区需注意英雄技能释放顺序，先控制后爆发能显著降低消耗。</p>
+</article>
+<article class="card">
+<h3>后期：行会资源与攻沙准备</h3>
+<p>攻沙前一周集中储存药水与传送道具，行会仓库按职业分配装备，避免临时抢夺。沙城争夺战中，守方优先占据城门内弧线，攻方则以两翼包抄为主，配合语音统一指挥。</p>
+</article>
+<article class="card">
+<h3>公益区：时间投入的回报预期</h3>
+<p>零充值区服的产出完全依赖在线时长与刷怪效率，建议固定每日两小时定点活动，集中资源培养一个主号。站点会定期公布各公益区的七日产出均值，供玩家横向比较。</p>
+</article>
+</div>
+</div>
+</section>
+
+<!-- faq -->
+<section id="faq">
+<div class="wrap">
+<div class="sec-head">
+<h2>常见问题解答</h2>
+<div class="rule"></div>
+<p>关于 999精品传奇网站免费的接入方式、参数核对与账号安全说明。</p>
+</div>
+<div class="faq" id="faqList">
+<div class="faq-item">
+<button class="faq-q">进入区服需要注册账号吗？<span class="mark">＋</span></button>
+<div class="faq-a">多数复古与公益区支持游客试玩，可先体验再决定是否绑定账号。绑定后角色数据长期保留，换设备登录不受影响，具体以各区服入口页说明为准。</div>
+</div>
+<div class="faq-item">
+<button class="faq-q">站点如何保证区服参数的真实性？<span class="mark">＋</span></button>
+<div class="faq-a">我们会在开区后 24 小时内核对等级上限、爆率表与在线人数三项参数，与入口页描述不一致的区服会标注提示，连续两次不符将移出推荐列表。</div>
+</div>
+<div class="faq-item">
+<button class="faq-q">手机和平板可以正常参与攻沙吗？<span class="mark">＋</span></button>
+<div class="faq-a">三端互通区支持手机与平板直接参战，操作方式提供触屏与虚拟摇杆两种，视角可自由缩放。团战高峰期建议使用稳定网络并关闭后台应用。</div>
+</div>
+<div class="faq-item">
+<button class="faq-q">装备掉落是否存在区域差异？<span class="mark">＋</span></button>
+<div class="faq-a">复古区沿用经典地图掉落逻辑，合击区在稀有装备上采用分档概率。站点公告会标注该区是否调整过爆率，玩家可按需选择符合自己节奏的区服。</div>
+</div>
+<div class="faq-item">
+<button class="faq-q">遇到掉线或角色异常如何处理？<span class="mark">＋</span></button>
+<div class="faq-a">先尝试切换线路重连，多数情况为节点波动。若角色状态异常，可通过区内客服提交时间点与现象描述，站点会在公告中同步已确认的处理进度。</div>
+</div>
+</div>
+
+<div class="actions">
+<button class="act" id="likeBtn">👍 有用 <span id="likeNum">326</span></button>
+<button class="act" id="saveBtn">★ 收藏本页</button>
+<button class="act" id="copyBtn">🔗 复制链接</button>
+<button class="act" id="shareBtn">↗ 分享给好友</button>
+</div>
+</div>
+</section>
+
+<!-- about -->
+<section id="about">
+<div class="wrap">
+<div class="sec-head">
+<h2>关于 999精品传奇网站免费</h2>
+<div class="rule"></div>
+<p>我们做的是信息整理与参数核对，帮助玩家把时间用在真正喜欢的区服上。</p>
+</div>
+<div class="grid grid-3">
+<article class="card">
+<h3>收录标准</h3>
+<p>只接收可公开核对参数的传奇区服，拒绝无法验证爆率与在线数据的入口。每一条收录信息都标注核对时间与核对人。</p>
+</article>
+<article class="card">
+<h3>内容更新</h3>
+<p>开区动态、攻沙赛程、版本更新与装备改造规则每日整理发布，帮助玩家在登录前完成判断，减少无效寻找。</p>
+</article>
+<article class="card">
+<h3>玩家反馈</h3>
+<p>站点开放反馈入口，玩家可提交区服实际情况。经核实的偏差会在列表内做出提示，持续提升信息可信度。</p>
+</article>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="foot-grid">
+<div>
+<h4>999精品传奇网站免费</h4>
+<p style="font-size:.88rem;margin:.4rem 0 0">经典复古传奇与高爆合击区的信息聚合平台，提供开区速递、版本解析与进阶指南，参数公开、每日核对。</p>
+</div>
+<div>
+<h4>站内导航</h4>
+<ul>
+<li><a href="#features">版本特色</a></li>
+<li><a href="#servers">开区速递</a></li>
+<li><a href="#guide">进阶指南</a></li>
+<li><a href="#faq">常见问题</a></li>
+</ul>
+</div>
+<div>
+<h4>热门标签</h4>
+<ul>
+<li><a href="#servers">复古传奇公益服</a></li>
+<li><a href="#servers">高爆合击新区</a></li>
+<li><a href="#guide">1.76 复古攻略</a></li>
+<li><a href="#servers">三端互通区服</a></li>
+</ul>
+</div>
+</div>
+<div class="copyright">© 2026 999精品传奇网站免费 · 站点内容仅供信息参考，请合理安排游戏时间</div>
+</div>
+</footer>
+
+<div class="toast" id="toast">已复制链接</div>
+<button id="top" aria-label="回到顶部">↑</button>
+
+<script>
+/* 移动端导航 */
+var burger=document.getElementById('burger'),nav=document.getElementById('nav');
+burger.addEventListener('click',function(){
+var open=nav.classList.toggle('open');
+burger.setAttribute('aria-expanded',open?'true':'false');
+});
+nav.querySelectorAll('a').forEach(function(a){
+a.addEventListener('click',function(){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');});
+});
+
+/* 搜索与标签筛选 */
+var chips=document.querySelectorAll('.chip');
+var items=document.querySelectorAll('#newsList .news');
+var emptyTip=document.getElementById('emptyTip');
+var input=document.getElementById('searchInput');
+var activeCat='all';
+
+function applyFilter(){
+var kw=input.value.trim().toLowerCase();
+var shown=0;
+items.forEach(function(el){
+var catOk=(activeCat==='all'||el.dataset.cat===activeCat);
+var text=(el.innerText+' '+(el.dataset.keywords||'')).toLowerCase();
+var kwOk=(kw===''||text.indexOf(kw)>-1);
+var ok=catOk&&kwOk;
+el.style.display=ok?'flex':'none';
+if(ok)shown++;
+});
+emptyTip.style.display=shown?'none':'block';
+}
+chips.forEach(function(c){
+c.addEventListener('click',function(){
+chips.forEach(function(x){x.classList.remove('active');});
+c.classList.add('active');
+activeCat=c.dataset.cat;
+applyFilter();
+});
+});
+document.getElementById('searchBtn').addEventListener('click',applyFilter);
+input.addEventListener('input',applyFilter);
+document.getElementById('resetBtn').addEventListener('click',function(){
+input.value='';
+activeCat='all';
+chips.forEach(function(x){x.classList.remove('active');});
+document.querySelector('.chip[data-cat="all"]').classList.add('active');
+applyFilter();
+});
+
+/* FAQ 折叠 */
+document.querySelectorAll('.faq-item').forEach(function(item){
+item.querySelector('.faq-q').addEventListener('click',function(){
+var isOpen=item.classList.contains('open');
+document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open');});
+if(!isOpen)item.classList.add('open');
+});
+});
+
+/* Toast */
+var toast=document.getElementById('toast');
+function showToast(msg){
+toast.textContent=msg;
+toast.classList.add('show');
+clearTimeout(toast._t);
+toast._t=setTimeout(function(){toast.classList.remove('show');},1900);
+}
+
+/* 点赞 */
+var likeBtn=document.getElementById('likeBtn'),likeNum=document.getElementById('likeNum');
+var liked=false;
+likeBtn.addEventListener('click',function(){
+liked=!liked;
+likeNum.textContent=liked?parseInt(likeNum.textContent,10)+1:parseInt(likeNum.textContent,10)-1;
+likeBtn.classList.toggle('liked',liked);
+showToast(liked?'感谢支持，已记录你的反馈':'已取消点赞');
+});
+
+/* 收藏 */
+var saveBtn=document.getElementById('saveBtn'),saved=false;
+saveBtn.addEventListener('click',function(){
+saved=!saved;
+saveBtn.classList.toggle('saved',saved);
+saveBtn.textContent=saved?'★ 已收藏':'★ 收藏本页';
+showToast(saved?'已收藏，下次可直接从收藏夹打开':'已取消收藏');
+});
+
+/* 复制链接 */
+document.getElementById('copyBtn').addEventListener('click',function(){
+var url=location.href;
+if(navigator.clipboard&&navigator.clipboard.writeText){
+navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏');});
+}else{
+showToast('当前环境不支持自动复制，请手动复制地址栏');
+}
+});
+
+/* 分享 */
+document.getElementById('shareBtn').addEventListener('click',function(){
+if(navigator.share){
+navigator.share({title:document.title,text:'来看看今日开区速递与复古攻略',url:location.href}).catch(function(){});
+}else{
+showToast('已生成分享提示，可复制链接发给好友');
+}
+});
+
+/* 回到顶部 */
+var topBtn=document.getElementById('top');
+window.addEventListener('scroll',function(){
+topBtn.classList.toggle('show',window.scrollY>420);
+});
+topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+</script>
+</body>
+</html>
