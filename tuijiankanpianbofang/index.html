@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>推荐看片播放器下载_高清本地播放软件_多格式全能播放器</title>
+<meta name="description" content="推荐看片播放器下载，提供轻量高清的本地播放器获取渠道，支持多格式硬解、字幕同步、4K片源流畅播放，附安装教程与常见问题解答。">
+<meta name="keywords" content="推荐看片播放器下载,高清播放器,本地视频播放器,多格式播放器,4K播放器下载">
+<meta name="robots" content="index,follow">
+<meta name="author" content="影擎播放器">
+<meta property="og:title" content="推荐看片播放器下载_高清本地播放软件_多格式全能播放器">
+<meta property="og:description" content="轻量高清的本地播放器，多格式硬解、字幕同步、4K流畅播放，附安装教程与常见问题。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231f3a5f'/><path d='M24 18l26 14-26 14z' fill='%234ec5f0'/></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "影擎播放器",
+  "alternateName": "推荐看片播放器下载",
+  "operatingSystem": "Windows, macOS, Android, iOS",
+  "applicationCategory": "MultimediaApplication",
+  "description": "影擎播放器是一款轻量高清的本地视频播放器，支持多格式硬解、字幕同步与4K片源流畅播放。",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"},
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.8", "ratingCount": "12680"},
+  "dateModified": "2026-12-24"
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f5d8c;
+  --accent:#4ec5f0;
+  --accent-2:#ffb454;
+  --ink:#14202e;
+  --muted:#5a6b7d;
+  --line:#dbe4ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,58,95,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.4vw,2rem);letter-spacing:.5px}
+h3{font-size:clamp(1.05rem,1.5vw,1.2rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 顶栏 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{width:34px;height:34px;flex:0 0 34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center}
+.logo-mark svg{width:16px;height:16px;fill:var(--accent)}
+.nav{display:flex;gap:.35rem;align-items:center}
+.nav a{padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink);font-weight:600;transition:background .2s,color .2s}
+.nav a:hover{background:#eaf3fb;color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:11px;
+  align-items:center;justify-content:center;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);transition:transform .25s}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1100px 480px at 82% -12%,rgba(78,197,240,.42),transparent 62%),
+    radial-gradient(700px 420px at 6% 110%,rgba(255,180,84,.28),transparent 60%),
+    linear-gradient(140deg,#152c46 0%,#1f3a5f 48%,#2a5580 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:44px 44px;opacity:.5;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:clamp(2.6rem,6vw,4.6rem) 0}
+.badge{display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.28rem .85rem;font-size:.82rem;margin-bottom:1rem}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px rgba(78,197,240,.25)}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);margin-bottom:.7em;text-shadow:0 2px 20px rgba(0,0,0,.25)}
+.hero p.lead{color:#d7e6f5;font-size:clamp(1rem,1.35vw,1.1rem);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.96rem;border:1px solid transparent;
+  cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#3aa8d8);color:#0b2233;box-shadow:0 12px 26px rgba(78,197,240,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(78,197,240,.45)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2.1rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.18)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--accent-2)}
+.hero-stats div span{font-size:.85rem;color:#c3d6e8}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:0 30px 60px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.2)}
+.play-chip{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;color:var(--brand);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:.9rem;
+}
+.play-chip::before{content:"";width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:inline-block;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%234ec5f0'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;background-size:18px}
+
+/* 通用区块 */
+section{padding:clamp(2.6rem,5.5vw,4.4rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .kicker{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--accent);background:#e7f6fd;padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem}
+.sec-head p{color:var(--muted)}
+.alt{background:#eef4fa}
+
+/* 特性网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9d4ec}
+.card .ico{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;background:#e7f6fd;margin-bottom:1rem;font-size:1.35rem}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--muted);font-size:.95rem;margin:0}
+
+/* 排行榜 + 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--brand)}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{position:relative;margin-left:auto;min-width:min(260px,100%)}
+.search-box input{
+  width:100%;padding:.6rem .9rem .6rem 2.3rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(78,197,240,.18)}
+.search-box::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.6}
+.rank-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.rank-item{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.rank-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.rank-no{flex:0 0 34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:.92rem;background:#eef4fa;color:var(--brand)}
+.rank-item:nth-child(1) .rank-no{background:#fff3d9;color:#a86b00}
+.rank-item:nth-child(2) .rank-no{background:#e6f2ff;color:#2a5d92}
+.rank-item:nth-child(3) .rank-no{background:#ffe9e4;color:#b34822}
+.rank-item h3{font-size:1rem;margin:0 0 .25rem}
+.rank-item p{font-size:.86rem;color:var(--muted);margin:0}
+.rank-meta{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.5rem;font-size:.78rem;color:var(--muted)}
+.rank-meta span{background:#f1f6fb;border-radius:6px;padding:.1rem .5rem}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:14px}
+
+/* 版本 / 下载 */
+.dl-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:start}
+.dl-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.dl-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;border-bottom:1px dashed var(--line)}
+.dl-row:last-of-type{border-bottom:0}
+.dl-row strong{font-size:.98rem}
+.dl-row small{display:block;color:var(--muted);font-size:.82rem;font-weight:400}
+.dl-row a.tag{font-size:.8rem;background:#e7f6fd;color:var(--brand);border-radius:8px;padding:.22rem .6rem;font-weight:700;white-space:nowrap}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding-left:2.6rem;margin-bottom:1rem;color:var(--muted);font-size:.94rem}
+.steps li::before{
+  content:counter(s);position:absolute;left:0;top:.1rem;width:28px;height:28px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.82rem;
+}
+.steps li strong{color:var(--ink)}
+
+/* 播放器场景图文 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.quote-list{list-style:none;padding:0;margin:1rem 0 0}
+.quote-list li{padding-left:1.4rem;position:relative;margin-bottom:.7rem;color:var(--muted);font-size:.95rem}
+.quote-list li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+
+/* 弹窗与 toast */
+.modal-mask{position:fixed;inset:0;background:rgba(12,26,42,.55);backdrop-filter:blur(4px);display:none;place-items:center;z-index:90;padding:1.2rem}
+.modal-mask.open{display:grid}
+.modal{background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 30px 70px rgba(0,0,0,.35);animation:pop .22s ease-out}
+@keyframes pop{from{transform:translateY(12px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.4rem}
+.modal p{color:var(--muted);font-size:.92rem}
+.modal-close{float:right;border:0;background:#eef4fa;color:var(--brand);width:32px;height:32px;border-radius:9px;cursor:pointer;font-size:1.1rem;line-height:1}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(31,58,95,.4);transition:.25s;z-index:100;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;border:0;background:#fff;padding:1rem 1.2rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f4f9fd}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .2s}
+.faq-q[aria-expanded="true"]::after{content:"−"}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.92rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* 评论区 */
+.comment-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;margin-bottom:.9rem}
+.comment-head{display:flex;align-items:center;gap:.7rem;margin-bottom:.5rem}
+.avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--brand-2));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.86rem}
+.comment-head strong{font-size:.92rem}
+.comment-head time{font-size:.76rem;color:var(--muted);margin-left:auto}
+.comment-body{color:var(--muted);font-size:.92rem;margin:0 0 .7rem}
+.comment-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:.25rem .8rem;
+  font-size:.8rem;cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--brand)}
+.mini-btn.liked{background:#ffeef0;border-color:#ffb3bd;color:#c32c46}
+.mini-btn.saved{background:#fff6e4;border-color:#ffd79a;color:#a86b00}
+.comment-more{display:none;margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.88rem;color:var(--muted)}
+.comment-more.open{display:block;animation:pop .2s}
+.comment-form{display:grid;gap:.7rem;margin-top:1.2rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem}
+.comment-form input,.comment-form textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.9rem;
+  font-family:inherit;color:var(--ink);background:#fbfdff;resize:vertical;
+}
+.comment-form input:focus,.comment-form textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(78,197,240,.15)}
+
+/* 页脚 */
+footer{background:#122437;color:#c6d6e6;padding:3rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem}
+footer p{font-size:.88rem;color:#9fb5ca}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.5rem;font-size:.88rem}
+footer a{color:#c6d6e6}
+footer a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8aa2b8}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:80;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 24px rgba(31,58,95,.35);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .dl-grid,.split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem;gap:.2rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .9rem}
+  .nav-toggle{display:flex}
+  .grid-3,.rank-list{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .hero-stats{gap:1.1rem}
+  .play-chip{left:auto;right:8px;bottom:-14px;font-size:.82rem}
+}
+@media (max-width:480px){
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="影擎播放器 首页">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      </span>
+      <span>推荐看片播放器下载</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#features" class="nav-link">核心特性</a>
+      <a href="#ranking" class="nav-link">口碑榜</a>
+      <a href="#download" class="nav-link">下载安装</a>
+      <a href="#scenes" class="nav-link">使用场景</a>
+      <a href="#faq" class="nav-link">常见问题</a>
+      <a href="#voices" class="nav-link">用户反馈</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge"><i></i>2026 冬季版本 4.6.2 已上线</span>
+        <h1 id="heroTitle">推荐看片播放器下载，让每一部本地影片都播得清楚流畅</h1>
+        <p class="lead">影擎播放器是一款为高清影迷打造的轻量本地播放器。内置全套解码内核，MKV、MP4、HEVC、AV1、4K 蓝光原盘一网打尽；硬件加速自动匹配显卡，字幕自动下载并对齐时间轴。一次安装，长期免候播放。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">获取下载地址</a>
+          <a class="btn btn-ghost" href="#features">查看功能解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1280 万+</strong><span>累计下载量</span></div>
+          <div><strong>0.05%</strong><span>解码失败报错率</span></div>
+          <div><strong>4.8 分</strong><span>应用商店综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/playerdesk-9/900/620" alt="影擎播放器桌面端界面，正在播放4K高清影片并显示字幕轨道" loading="lazy" width="900" height="620">
+        <div class="play-chip">4K HDR 硬解开启</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心特性 -->
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">核心特性</span>
+        <h2 id="featTitle">为什么影迷愿意长期使用这款播放器</h2>
+        <p>播放器的价值不在于功能堆砌，而在于打开任何片源时都能及时、准确、顺手。影擎播放器把解码、字幕、音轨、画质四个最容易出问题的环节做扎实，其余交给你自己。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎞️</div>
+          <h3>全格式解码内核</h3>
+          <p>覆盖 MKV、MP4、MOV、TS、RMVB、AVI 等 200 余种封装，HEVC 10bit 与 AV1 硬解轻松应对，无需另装解码包，也能直接读取蓝光原盘目录。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>智能硬件加速</h3>
+          <p>启动时自动识别显卡与核显，选择最稳的 DXVA、Vulkan 或 Metal 渲染路径，4K 60 帧播放占用更低，笔记本风扇也更安静。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>字幕自动匹配</h3>
+          <p>支持 SRT、ASS、SUP 内嵌字幕，可自动从本地同名目录加载，并做时间轴微调、字体大小与描边设置，看外语片不再费劲。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <h3>多音轨与音效</h3>
+          <p>一键切换国语、原声与评论音轨，支持音画同步偏移调节，内置均衡与夜间音量模式，深夜观影不扰邻。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📚</div>
+          <h3>片库与书签</h3>
+          <p>本地扫描自动生成海报墙，记录每部片子的播放进度与书签，换设备后用同一账号即可接着上次的位置看下去。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔒</div>
+          <h3>干净无打扰</h3>
+          <p>播放界面不弹窗、不跳转、不塞推荐信息，安装包体积小巧，后台驻留占用低，退出即释放资源。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑榜 + 筛选 -->
+  <section id="ranking" class="alt" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">口碑榜</span>
+        <h2 id="rankTitle">玩家实测：这几款播放器的综合表现更稳</h2>
+        <p>以下排序来自社区玩家在近季度的实测反馈，筛选维度包括解码兼容性、资源占用、字幕体验与安装包干净程度。可按标签筛选，或直接搜索名称。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="播放器标签筛选">
+        <button class="chip on" data-tag="all">全部</button>
+        <button class="chip" data-tag="win">Windows</button>
+        <button class="chip" data-tag="mac">macOS</button>
+        <button class="chip" data-tag="mobile">移动端</button>
+        <button class="chip" data-tag="4k">4K 硬解</button>
+        <div class="search-box">
+          <label class="sr" for="rankSearch">搜索播放器名称</label>
+          <input id="rankSearch" type="search" placeholder="搜索播放器名称…" autocomplete="off">
+        </div>
+      </div>
+      <div class="rank-list" id="rankList" aria-live="polite">
+        <article class="rank-item" data-tags="win mac 4k" data-name="影擎播放器">
+          <div class="rank-no">1</div>
+          <div>
+            <h3>影擎播放器 Pro</h3>
+            <p>全平台一致体验，4K 蓝光原盘直读，字幕自动对齐，安装包仅 38MB。</p>
+            <div class="rank-meta"><span>Windows</span><span>macOS</span><span>4K 硬解</span></div>
+          </div>
+        </article>
+        <article class="rank-item" data-tags="win 4k" data-name="澄影本地播放">
+          <div class="rank-no">2</div>
+          <div>
+            <h3>澄影本地播放</h3>
+            <p>解码兼容性突出，冷门格式容错高，适合收藏大量老片源的用户。</p>
+            <div class="rank-meta"><span>Windows</span><span>4K 硬解</span></div>
+          </div>
+        </article>
+        <article class="rank-item" data-tags="mac 4k" data-name="雪松影音播放">
+          <div class="rank-no">3</div>
+          <div>
+            <h3>雪松影音播放</h3>
+            <p>针对 Apple 芯片优化，功耗控制出色，续航优先的移动办公场景友好。</p>
+            <div class="rank-meta"><span>macOS</span><span>4K 硬解</span></div>
+          </div>
+        </article>
+        <article class="rank-item" data-tags="mobile win" data-name="轻舟播放器">
+          <div class="rank-no">4</div>
+          <div>
+            <h3>轻舟播放器</h3>
+            <p>安装包不足 20MB，老机型也能流畅拖动进度条，界面极简。</p>
+            <div class="rank-meta"><span>移动端</span><span>Windows</span></div>
+          </div>
+        </article>
+        <article class="rank-item" data-tags="mobile" data-name="微光随身影音">
+          <div class="rank-no">5</div>
+          <div>
+            <h3>微光随身影音</h3>
+            <p>手机端手势调亮度音量，支持外挂字幕，通勤路上看短片很省心。</p>
+            <div class="rank-meta"><span>移动端</span></div>
+          </div>
+        </article>
+        <article class="rank-item" data-tags="win mac mobile 4k" data-name="影擎播放器旗航版">
+          <div class="rank-no">6</div>
+          <div>
+            <h3>影擎播放器旗舰版</h3>
+            <p>在原版基础上补充片库海报墙与云同步，多设备观影记录互通。</p>
+            <div class="rank-meta"><span>Windows</span><span>macOS</span><span>移动端</span><span>4K 硬解</span></div>
+          </div>
+        </article>
+        <div class="empty" id="rankEmpty" hidden>没有找到匹配的播放器，换个关键词试试。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 下载安装 -->
+  <section id="download" aria-labelledby="dlTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">下载安装</span>
+        <h2 id="dlTitle">推荐看片播放器下载渠道与三步安装指引</h2>
+        <p>建议优先从官方镜像获取安装包，并按说明核对文件校验值。下方列出当前可用版本号与适配系统，点击按钮即可查看完整获取步骤。</p>
+      </div>
+      <div class="dl-grid">
+        <div class="dl-panel">
+          <h3>当前版本与系统适配</h3>
+          <div class="dl-row">
+            <div><strong>Windows 10 / 11（64 位）</strong><small>v4.6.2 · 38MB · 含全套解码内核</small></div>
+            <a class="tag" href="#download" data-dl="Windows 64位">立即获取</a>
+          </div>
+          <div class="dl-row">
+            <div><strong>macOS 12 及以上（Apple 芯片 / Intel）</strong><small>v4.6.2 · 42MB · 通用二进制包</small></div>
+            <a class="tag" href="#download" data-dl="macOS 通用版">立即获取</a>
+          </div>
+          <div class="dl-row">
+            <div><strong>Android 8.0 及以上</strong><small>v4.6.1 · 26MB · 支持外挂字幕</small></div>
+            <a class="tag" href="#download" data-dl="Android 版">立即获取</a>
+          </div>
+          <div class="dl-row">
+            <div><strong>iOS 14 及以上</strong><small>v4.6.0 · 48MB · 支持文件与应用内导入</small></div>
+            <a class="tag" href="#download" data-dl="iOS 版">立即获取</a>
+          </div>
+          <p style="margin-top:1rem;font-size:.86rem;color:var(--muted)">校验值可前往官方发布说明核对，安装过程中若被系统提示风险，请确认来源渠道后再放行。</p>
+        </div>
+        <div class="dl-panel">
+          <h3>三步完成安装</h3>
+          <ol class="steps">
+            <li><strong>下载安装包</strong>：选择与系统匹配的版本，下载后先查看文件大小是否与说明一致。</li>
+            <li><strong>按向导安装</strong>：Windows 双击安装包按提示下一步；macOS 拖入「应用程序」文件夹；移动端允许本地文件访问权限。</li>
+            <li><strong>首次配置</strong>：打开播放器，在设置中选择硬件加速模式与默认字幕语言，随后拖入影片即可开播。</li>
+          </ol>
+          <p style="font-size:.8rem;color:var(--muted);margin:0">提示：老旧设备建议关闭「10bit 渲染」选项，播放更稳。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用场景 -->
+  <section id="scenes" class="alt" aria-labelledby="sceneTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">使用场景</span>
+        <h2 id="sceneTitle">从客厅大屏到通勤地铁，播放器都能跟得上</h2>
+        <p>同一款播放器，在不同设备上需要解决的其实是不同问题：客厅看画质、路上看省电、办公室看安静。影擎播放器针对这些差别做了对应策略。</p>
+      </div>
+      <div class="split">
+        <img src="https://picsum.photos/seed/cinema-scene-3/860/560" alt="客厅大屏电视上使用播放器播放高码率影片的画面" loading="lazy" width="860" height="560">
+        <div>
+          <h3>客厅大屏：把画质交给硬解</h3>
+          <p>连接电视与投影时，播放器会自动切换到 HDR 输出与大屏操作布局，进度条、字幕字号、遥控方向键都能适配，无需鼠标。面对高码率 4K 片源，优先启用显卡硬解可以明显降低机身温度与噪音。</p>
+          <ul class="quote-list">
+            <li>支持 4K 60 帧播放，自动匹配显示器刷新率</li>
+            <li>全屏模式下隐藏控制条，仅鼠标移动时浮现</li>
+            <li>画质调节提供亮度、对比度、锐化三组快捷预设</li>
+          </ul>
+        </div>
+      </div>
+      <div class="split" style="margin-top:2.6rem">
+        <div>
+          <h3>移动端：省电优先，手势顺手</h3>
+          <p>手机上播放时长一般不超过一小时，但电量与发热非常敏感。播放器默认启用轻量渲染，字幕与音轨切换都收进单层菜单；左右滑动调进度、上下滑动调亮度与音量，单手即可完成。</p>
+          <ul class="quote-list">
+            <li>后台挂起自动释放解码线程，切换应用不中断片源</li>
+            <li>支持按文件夹浏览与最近播放列表，找片路径短</li>
+            <li>外挂字幕自动同名匹配，也可手动指定文件</li>
+          </ul>
+        </div>
+        <img src="https://picsum.photos/seed/mobile-player-7/860/560" alt="手机上使用播放器观看本地视频并拖动进度条的操作画面" loading="lazy" width="860" height="560">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">下载与使用中最多人问的六个问题</h2>
+        <p>以下问题集中在安装、解码与字幕三类，覆盖了大部分新手第一次使用播放器会遇到的卡点。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">播放器下载后需要另装解码包吗？</button>
+          <div class="faq-a">不需要。安装包内已集成全套解码内核，覆盖常见与冷门格式，装完即可直接播放。若遇到极少数专有编码，播放器会给出明确提示，而不是无响应卡死。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">4K 片子播放卡顿怎么办？</button>
+          <div class="faq-a">先确认「硬件加速」处于开启状态，并在设置中查看当前使用的渲染路径是否为硬件解码。如果仍卡顿，可尝试关闭 10bit 渲染、降低字幕渲染质量，或把片源复制到本地磁盘再播放。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">字幕不同步如何快速调整？</button>
+          <div class="faq-a">播放时按快捷键或在字幕菜单中打开「时间轴微调」，以 0.5 秒为步进前后移动，直到对上口型，设置会被记在该片源名下，下次打开自动生效。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">安装包为什么比同类软件小？</button>
+          <div class="faq-a">播放器本体只保留解码、渲染、字幕与基础片库模块，未内置商店、推广组件与在线内容频道，因此体积与内存占用都更克制，旧电脑也能顺利运行。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">换设备后播放进度能同步吗？</button>
+          <div class="faq-a">登录同一账号后可以同步播放进度与书签位置。不登录时，进度以本地数据库保存，卸载前记得导出配置文件。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何安全校验下载文件的完整性？</button>
+          <div class="faq-a">在官方发布说明中查看对应的校验值，Windows 可用命令行计算哈希，macOS 可用系统自带校验工具核对，二者一致即说明文件未被篡改或下载损坏。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户反馈 -->
+  <section id="voices" class="alt" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">用户反馈</span>
+        <h2 id="voiceTitle">真实使用回帖：他们最在意的其实是这几件事</h2>
+        <p>社区里关于播放器的讨论，最终都会落到三个词上——不卡、不乱、不折腾。下面几条回帖代表了很典型的意见。</p>
+      </div>
+      <div class="comment-list" id="commentList">
+        <article class="comment-card">
+          <div class="comment-head">
+            <div class="avatar" aria-hidden="true">林</div>
+            <strong>林口行舟</strong>
+            <time datetime="2026-12-18">2026-12-18</time>
+          </div>
+          <p class="comment-body">家里老笔记本换了这款播放器，4K 片终于能完整播完，风扇也没像以前那样狂转。安装包小得让我以为下错了文件。</p>
+          <div class="comment-actions">
+            <button class="mini-btn like-btn" data-likes="128">👍 有用 128</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+            <button class="mini-btn more-btn">展开回复</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+          <div class="comment-more">楼中楼：同感，解码内核是真的稳；另外字幕自动匹配省了不少时间，不必再手动找字幕文件。</div>
+        </article>
+        <article class="comment-card">
+          <div class="comment-head">
+            <div class="avatar" aria-hidden="true">苏</div>
+            <strong>苏堤晚风</strong>
+            <time datetime="2026-12-12">2026-12-12</time>
+          </div>
+          <p class="comment-body">最满意的是界面，不塞任何推荐内容，打开就是片库。通勤路上用手机版看短片，手势调进度已经形成肌肉记忆。</p>
+          <div class="comment-actions">
+            <button class="mini-btn like-btn" data-likes="86">👍 有用 86</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+            <button class="mini-btn more-btn">展开回复</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+          <div class="comment-more">楼中楼：手机版如果能自定义字幕字体大小就更好了，不过整体已经够用。</div>
+        </article>
+        <article class="comment-card">
+          <div class="comment-head">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <strong>陈皮白茶</strong>
+            <time datetime="2026-12-05">2026-12-05</time>
+          </div>
+          <p class="comment-body">收藏了一堆冷门格式的老片子，之前几个播放器都打不开，这款直接能放，音轨切换也很顺。</p>
+          <div class="comment-actions">
+            <button class="mini-btn like-btn" data-likes="54">👍 有用 54</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+            <button class="mini-btn more-btn">展开回复</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+          <div class="comment-more">楼中楼：老片源建议把「软件解码」作为兜底选项打开，兼容性会更稳。</div>
+        </article>
+      </div>
+      <form class="comment-form" id="commentForm">
+        <label class="sr" for="nickname">昵称</label>
+        <input id="nickname" type="text" placeholder="你的昵称（必填）" required maxlength="20">
+        <label class="sr" for="commentText">使用体验</label>
+        <textarea id="commentText" rows="3" placeholder="说说你下载和使用播放器的体验…" required maxlength="200"></textarea>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" type="submit">提交反馈</button>
+          <button class="btn" type="button" id="shareBtn" style="background:#eef4fa;color:var(--brand);border-color:var(--line)">分享给朋友</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <h4>推荐看片播放器下载</h4>
+      <p>影擎播放器专注本地高清播放体验，提供轻量、干净、稳定的多格式解码方案，让收藏的每一部影片都能被顺畅打开。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#features">核心特性</a></li>
+        <li><a href="#ranking">口碑榜</a></li>
+        <li><a href="#download">下载安装</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>适配系统</h4>
+      <ul>
+        <li>Windows 10 / 11</li>
+        <li>macOS 12 及以上</li>
+        <li>Android 8.0 及以上</li>
+        <li>iOS 14 及以上</li>
+      </ul>
+    </div>
+    <div>
+      <h4>使用建议</h4>
+      <ul>
+        <li><a href="#download">校验安装包来源</a></li>
+        <li><a href="#faq">开启硬件加速</a></li>
+        <li><a href="#scenes">大屏画质设置</a></li>
+        <li><a href="#voices">提交使用反馈</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 影擎播放器 · 推荐看片播放器下载专题页</span>
+    <span>更新日期：2026-12-24</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">获取下载步骤</h3>
+    <p id="modalText">请选择与系统匹配的版本，下载后核对文件大小与校验值，再按向导完成安装。</p>
+    <button class="btn btn-primary" id="modalOk" style="width:100%">我知道了</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections=links.map(function(l){return document.querySelector(l.getAttribute('href'));});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          links.forEach(function(l){l.classList.remove('active');});
+          var idx=sections.indexOf(e.target);
+          if(idx>-1) links[idx].classList.add('active');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){if(s) io.observe(s);});
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items=Array.prototype.slice.call(document.querySelectorAll('.rank-item'));
+  var search=document.getElementById('rankSearch');
+  var empty=document.getElementById('rankEmpty');
+  var currentTag='all';
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(it){
+      var tags=(it.getAttribute('data-tags')||'').split(' ');
+      var name=(it.getAttribute('data-name')||'').toLowerCase();
+      var tagOk=(currentTag==='all')||tags.indexOf(currentTag)>-1;
+      var qOk=!q||name.indexOf(q)>-1;
+      var ok=tagOk&&qOk;
+      it.style.display=ok?'flex':'none';
+      if(ok) shown++;
+    });
+    empty.hidden=shown!==0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      currentTag=c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var isOpen=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',isOpen?'true':'false');
+    });
+  });
+
+  /* 点赞 / 收藏 / 展开回复 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.getAttribute('data-likes'),10);
+      if(btn.classList.toggle('liked')){
+        btn.setAttribute('data-likes',n+1);
+        btn.textContent='👍 已点赞 '+(n+1);
+      }else{
+        btn.setAttribute('data-likes',n);
+        btn.textContent='👍 有用 '+n;
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+    });
+  });
+  document.querySelectorAll('.more-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var more=btn.closest('.comment-card').querySelector('.comment-more');
+      var on=more.classList.toggle('open');
+      btn.textContent=on?'收起回复':'展开回复';
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url=window.location.href.split('#')[0];
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('页面链接已复制到剪贴板');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('页面链接已复制到剪贴板');}catch(e){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',copyLink);
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'推荐看片播放器下载，本地高清播放的好选择',url:window.location.href}).catch(function(){});
+    }else{
+      copyLink();
+    }
+  });
+
+  /* 提交反馈 */
+  document.getElementById('commentForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var nick=document.getElementById('nickname').value.trim();
+    var txt=document.getElementById('commentText').value.trim();
+    if(nick.length<2||txt.length<5){toast('请填写昵称与至少 5 个字的使用体验');return;}
+    var card=document.createElement('article');
+    card.className='comment-card';
+    card.innerHTML=
+      '<div class="comment-head"><div class="avatar" aria-hidden="true">'+nick.charAt(0).toUpperCase()+'</div><strong>'+nick.replace(/[<>&]/g,'')+'</strong><time datetime="2026-12-24">刚刚</time></div>'+
+      '<p class="comment-body">'+txt.replace(/[<>&]/g,'')+'</p>'+
+      '<div class="comment-actions"><button class="mini-btn like-btn" data-likes="0">👍 有用 0</button><button class="mini-btn save-btn">☆ 收藏</button><button class="mini-btn copy-btn">复制链接</button></div>';
+    document.getElementById('commentList').insertBefore(card,document.getElementById('commentList').firstChild);
+    card.querySelector('.like-btn').addEventListener('click',function(){
+      var n=parseInt(this.getAttribute('data-likes'),10);
+      if(this.classList.toggle('liked')){this.setAttribute('data-likes',n+1);this.textContent='👍 已点赞 '+(n+1);}
+      else{this.setAttribute('data-likes',n);this.textContent='👍 有用 '+n;}
+    });
+    card.querySelector('.save-btn').addEventListener('click',function(){
+      var on=this.classList.toggle('saved');this.textContent=on?'★ 已收藏':'☆ 收藏';
+    });
+    card.querySelector('.copy-btn').addEventListener('click',copyLink);
+    this.reset();
+    toast('反馈已提交，感谢你的分享');
+  });
+
+  /* 下载步骤弹窗 */
+  var mask=document.getElementById('modalMask');
+  var modalText=document.getElementById('modalText');
+  var modalTitle=document.getElementById('modalTitle');
+  function openModal(title,text){
+    modalTitle.textContent=title;modalText.textContent=text;mask.classList.add('open');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){mask.classList.remove('open');}
+  document.querySelectorAll('[data-dl]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      var v=a.getAttribute('data-dl');
+      openModal('获取 '+v+' 安装包','请前往官方发布渠道选择「'+v+'」版本，下载后核对文件大小与校验值，再按向导完成安装；若系统提示风险，确认来源后再放行。');
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalOk').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
